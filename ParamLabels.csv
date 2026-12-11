@@ -723,7 +723,10 @@
 0x130d776c76,additions_attack_14
 0x137a705ce0,additions_attack_15
 0x13e3790d5a,additions_attack_16
+0x157f4e79ae,adepthasteroidfighter
+0x1097a60e29,adepthbattleship
 0x0b7bae68ad,adepthscene
+0x12044a1fe8,adepthspacefighter
 0x08c50ca65a,adhesion
 0x166735dde8,adhesion_floor_invalid
 0x073decf86d,adj_2_l
@@ -4196,6 +4199,7 @@
 0x1239fe1452,bg_miigunner_final
 0x15cebc6e6a,bg_miiswordsman_final
 0x0e3a69384e,bg_model_infos
+0x0e2690f363,bg_model_names
 0x0f874067c0,bg_motion_infos
 0x1112515372,bg_murabito_final
 0x0d27fd38e6,bg_ness_final
@@ -8843,8 +8847,12 @@
 0x036a6d4ed4,coe
 0x05a29f1c52,coeff
 0x0b3f061b61,coefficient
+0x0ec53fc713,coil_offsets_l
+0x0e3f30fa70,coil_offsets_r
 0x1105bfb6ea,coil_rotation_y_l
 0x11ffb08b89,coil_rotation_y_r
+0x1312e54980,coil_start_frames_l
+0x13e8ea74e3,coil_start_frames_r
 0x045569975d,coin
 0x06205cb624,coin_e
 0x0d52da42ec,coingetoffset
@@ -9325,6 +9333,7 @@
 0x0a84a0a3ed,content_id
 0x0813e32adf,continue
 0x1a26217638,continue_just_shield_count
+0x0fbaf3d6f8,continued_frame
 0x1328b904b1,continuity_in_frame
 0x10445ef75b,continuous_frame
 0x196953b1aa,continuous_generate_frame
@@ -13372,12 +13381,15 @@
 0x0ab211b5cb,disp_width
 0x10aeb47b42,disp_y_scale_spd
 0x088612665a,dispatch
+0x1a19530183,display_arukume_move_speed
+0x1a9a6fba5a,display_arukume_move_width
 0x0fa13ee0a2,display_car_max
 0x0f9d33dffb,display_car_min
 0x16528196de,display_down_add_speed
 0x125c27a750,display_down_speed
 0x1248990871,display_live_frame
 0x1497091469,display_notice_frame
+0x17ee7a681c,display_octo_live_frame
 0x11a1ba23df,display_pop_frame
 0x169c2a9a61,display_pop_next_frame
 0x0ded163e6f,display_scale
@@ -21661,6 +21673,7 @@
 0x0cb217a745,floor_move_x
 0x0cc51097d3,floor_move_y
 0x164bc70526,floor_moving_intervals
+0x17bd2d0e85,floor_omen_effect_delay
 0x0acc25f876,floor_only
 0x0b76db05bf,floor_param
 0x14cb4cb2b0,floor_pattern_double
@@ -22382,6 +22395,7 @@
 0x0f868141a7,funsui_def_a_ht
 0x0f9434ee49,funsui_def_b_ht
 0x0f2c88892c,funsui_def_c_ht
+0x1124e57d96,funsui_disp_ofs_y
 0x116a32f2d7,funsui_down_speed
 0x11c66b3cce,funsui_h_select_h
 0x1033eeb482,funsui_init_a_ht
@@ -23114,6 +23128,8 @@
 0x03bbcb9958,gfa
 0x05bdfe45dd,gfa_a
 0x0414b5fda6,gfab
+0x0f15c794dd,gfox_accframe_a
+0x0f8ccec567,gfox_accframe_b
 0x1750116f80,gfox_barrel_attack_data
 0x11708aae97,gfox_beam_durable
 0x1777e11995,gfox_charge_attack_data
@@ -25317,6 +25333,7 @@
 0x0508e96eb9,hoge1
 0x08f58ca4f2,hogehoge
 0x051d3343f0,hogel
+0x0e97f09501,hoissle_offset
 0x106eb58aa8,hoist_hold_frame
 0x0dde0fe3d4,hokahoka_data
 0x0cb631019b,hokahoka_lv1
@@ -31789,6 +31806,9 @@
 0x170b47bb55,killer_capsule_position
 0x15d3ded2b3,killer_capsule_radius
 0x17f3b38909,killer_capsule_velocity
+0x18d85eedcc,killer_chaser_back_pos_x
+0x13074950e2,killer_chaser_frame
+0x19e4ef4dfc,killer_chaser_front_pos_x
 0x1819352d08,killer_danger_front_area
 0x174f635702,killer_danger_rear_area
 0x1a17ace894,killer_effect_fading_frame
@@ -36791,6 +36811,7 @@
 0x112b97d5c9,mimic_target_zone
 0x178f71b805,mimic_wait_attack_param
 0x1a9966f4ac,mimic_wait_explosion_frame
+0x17f5992512,mimic_wait_fading_frame
 0x134f9e5d84,mimic_wait_interval
 0x09197762fc,mimicutie
 0x0d88fb3c36,mimicutie_obj
@@ -38678,6 +38699,8 @@
 0x05dd358d19,oil_a
 0x05443cdca3,oil_b
 0x05333bec35,oil_c
+0x1da93aa5c9,oil_guest_move_wait_frame_max
+0x1d95379a90,oil_guest_move_wait_frame_min
 0x1945f17bf4,oil_man_attack_data_param
 0x1a211aa086,oil_man_attack_shape_param
 0x1afe09077b,oil_man_damage_shape_param
@@ -47495,6 +47518,7 @@
 0x12ee301946,rrate_taxi_visible
 0x0fd2e1ef97,rrate_ufo_crash
 0x11cf1825a8,rrate_ufo_visible
+0x1336038eaa,rrate_usagi_balloon
 0x144dd0bf0b,rrate_vision_capture
 0x0e94b835a4,rrate_wallleft
 0x0f26f6245d,rrate_wallright
@@ -61783,6 +61807,7 @@
 0x0c8d58108a,shadow_light
 0x0acd2a6dec,shadow_man
 0x0cfc1f88e3,shadow_mario
+0x116a5988c5,shadow_modle_name
 0x0c8fbdd266,shadow_pos_x
 0x0cf8bae2f0,shadow_pos_y
 0x0c61b3b34a,shadow_pos_z
