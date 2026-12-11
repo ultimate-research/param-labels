@@ -6968,8 +6968,12 @@
 0x156fc844d8,cannon_c_attack_r_fix
 0x16b2cdcb89,cannon_c_attack_vector
 0x1761096817,cannon_c_hit_stop_frame
+0x1a4db760c6,cannon_c_rotation_interval
 0x10e6943fbf,cannon_c_scale_x
 0x1091930f29,cannon_c_scale_y
+0x171617142a,cannon_c_shooting_delay
+0x1f029b1f08,cannon_c_shooting_effect_offset
+0x1aa7fd84c5,cannon_c_shooting_settings
 0x1204f80cb2,cannon_charge_time
 0x0b017587f8,cannon_cost
 0x0cfdd78b63,cannon_depth
@@ -6983,8 +6987,12 @@
 0x15395cf02e,cannon_l_attack_r_fix
 0x16e6450814,cannon_l_attack_vector
 0x17efe30f2d,cannon_l_hit_stop_frame
+0x1a0e28f608,cannon_l_rotation_interval
 0x10392df06e,cannon_l_scale_x
 0x104e2ac0f8,cannon_l_scale_y
+0x1798fd7310,cannon_l_shooting_delay
+0x1fe18e14c1,cannon_l_shooting_effect_offset
+0x1ae462120b,cannon_l_shooting_settings
 0x1319ddd589,cannon_launch_delay
 0x18cd147d51,cannon_move_interval_max
 0x18f1194208,cannon_move_interval_min
