@@ -14103,6 +14103,11 @@
 0x0956f72c16,drcapsule
 0x09e725c6b8,dreambert
 0x1187c0bc6b,dribble_and_spitz
+0x1036be6328,drifter_box_rate
+0x14a7bb5d61,drifter_interval_max
+0x149bb66238,drifter_interval_min
+0x16efb0a328,drifter_klap_trap_rate
+0x10d1b4c154,drifter_log_rate
 0x05a1ecb7f0,drill
 0x16760f7554,drill_attack_adventure
 0x0958fafbe7,drill_end
@@ -31948,6 +31953,7 @@
 0x20c7f10baa,kiteruguma_wall_jump_probability
 0x07c2232187,kkslide
 0x081f17ca3f,kkslider
+0x1797f3e138,klap_trap_damage_shapes
 0x1e7dc0e7df,klap_trap_gravity_acceleration
 0x1c83e48c24,klap_trap_high_jump_attack_z
 0x19f75b94df,klap_trap_high_jump_frame
