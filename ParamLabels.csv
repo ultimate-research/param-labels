@@ -470,6 +470,7 @@
 0x19150ea98d,ab_u_shooting_speed_x_mul
 0x19286e803d,ab_u_shooting_speed_y_mul
 0x1cb9b01f22,ab_u_shooting_stable_speed_x
+0x0dc5004c83,abarriertable
 0x08ac865cde,ability1
 0x08358f0d64,ability2
 0x0842883df2,ability3
@@ -762,6 +763,7 @@
 0x0b99cc3fbc,aerial_type
 0x06adb24841,aerith
 0x05719229d8,aeron
+0x0e37336c09,aeventpostable
 0x0299ee8c74,af
 0x05b864a9f0,afall
 0x0825fffa1d,affinity
@@ -37910,6 +37912,7 @@
 0x0afd343270,napalm_man
 0x16ce751ff5,narration_timing_table
 0x18dc3da86f,narration_timing_table_l
+0x125d8bb8b2,narray_ashiba_list
 0x095d297d16,naruko_00
 0x092a2e4d80,naruko_01
 0x04f4d33d64,nash
@@ -37955,6 +37958,7 @@
 0x06b1d882a7,nature
 0x0707e183ad,navarre
 0x0505fc634f,nayru
+0x134527291e,nbound_hanenbou_max
 0x08cda15323,nc_scale
 0x07da4c9ad0,ncolor0
 0x07ad4baa46,ncolor1
@@ -38386,6 +38390,8 @@
 0x1cd82b42ac,nrandcoord_l_whispy_wind_2nd
 0x18d2ec66e2,nrandcoord_r_whispy_wind
 0x1c8e5e2347,nrandcoord_r_whispy_wind_2nd
+0x14d5a9ba32,nrhythm_hanenbou_max
+0x14e9a4856b,nrhythm_hanenbou_min
 0x09d96ba5c2,nso_datas
 0x06c70baee1,nso_id
 0x0425cbfc4f,null
@@ -69847,6 +69853,7 @@
 0x08d30b637e,squitter
 0x036044248d,src
 0x0486bb9144,srgb
+0x0b35f418b7,sringlength
 0x193ff9e82c,ss_filter_bilevel1.nutexb
 0x19b176efcf,ss_filter_bilevel2.nutexb
 0x197ddcef51,ss_filter_bilevel3.nutexb
