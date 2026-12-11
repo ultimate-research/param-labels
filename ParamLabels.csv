@@ -14536,10 +14536,15 @@
 0x16019bba24,dys_fix_surinuke_e_set
 0x16463bc0f4,dys_fix_surinuke_f_set
 0x167b5be944,dys_fix_surinuke_g_set
+0x12abfd03d1,dys_fortitudo__set
 0x11642bd2dc,dys_fortitudo_set
 0x194d01dd80,dys_fortitudo_set_forti00
 0x19a30fbcac,dys_fortitudo_set_forti02
 0x1498335762,dys_gareki_break_set
+0x2822eaea28,dys_gareki_break_set_gareki_break_00.omo
+0x281f8ac398,dys_gareki_break_set_gareki_break_01.omo
+0x28582ab948,dys_gareki_break_set_gareki_break_02.omo
+0x28654a90f8,dys_gareki_break_set_gareki_break_03.omo
 0x16d62dd7d2,dys_green_r_nokoru_set
 0x13077017d6,dys_guest_asami_set
 0x18097a4bf4,dys_guest_ayasiineko_set
@@ -14799,6 +14804,8 @@
 0x28f9bd0a2d,edge_color_grading_start_frame_effect_r1
 0x2860b45b97,edge_color_grading_start_frame_effect_r2
 0x2817b36b01,edge_color_grading_start_frame_effect_r3
+0x13f72af188,edge_disable_timing
+0x12631cde5d,edge_enable_timing
 0x1195f16662,edge_end_chara_r1
 0x110cf837d8,edge_end_chara_r2
 0x117bff074e,edge_end_chara_r3
@@ -15331,6 +15338,7 @@
 0x12362a28c7,effect_line_target
 0x15b3943d7c,effect_line_up_target
 0x11a3e9f12a,effect_line_width
+0x1e8e8c39be,effect_locator_name_purgatorio
 0x1b3287330c,effect_locator_name_reality
 0x0d4ea2a547,effect_margin
 0x0a475c4a86,effect_max
@@ -41947,6 +41955,7 @@
 0x196af1519c,purgatorio_fade_in_length
 0x20d1f14477,purgatorio_fade_out_delay_length
 0x1aa3642ada,purgatorio_fade_out_length
+0x1d098ba7ad,purgatorio_highlight_sections
 0x18a1357005,purgatorio_light_color_b
 0x18d15f848a,purgatorio_light_color_g
 0x18bc826061,purgatorio_light_color_r
@@ -47941,6 +47950,10 @@
 0x075bcada72,s4_hold
 0x0cb5fbd5d1,s4_speed_mul
 0x03dbd0dc6a,s4s
+0x157a24357e,s77_umbra_c_fortitudo
+0x144ec1a45c,s77_umbra_c_inspired
+0x16e3727acf,s77_umbra_far_affinity
+0x17b79643bd,s77_umbra_near_affinity
 0x11a3402aa3,s_00cmant0__swing
 0x14d1389852,s_00cmant0__swingcol
 0x118430ff96,s_00lmant0__swing
@@ -60297,6 +60310,7 @@
 0x085286d72b,sequence
 0x0f81fc5438,sequence_common
 0x149a8d89fc,sequence_play_frames
+0x13e41c03eb,sequence_purgatorio
 0x107a86dace,sequence_reality
 0x052e640703,serch
 0x06234750ca,serena
