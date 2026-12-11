@@ -38475,6 +38475,10 @@
 0x14ed06357b,odin_break_end_frame
 0x169e219eb1,odin_break_start_frame
 0x14dc629a0c,odin_cliff_end_frame
+0x10aed2214c,odin_col_cliff_l
+0x1054dd1c2f,odin_col_cliff_r
+0x105f47b283,odin_col_crush_l
+0x10a5488fe0,odin_col_crush_r
 0x0a21f9dd47,odin_crush
 0x109e192497,odin_crush_frame
 0x1195eb21b7,odin_danger_crush
@@ -38482,6 +38486,8 @@
 0x14b54959a8,odin_effect_settings
 0x138444bd3a,odin_light_settings
 0x1331dddd7a,odin_model_settings
+0x106cf448bb,odin_nam_cliff_l
+0x1096fb75d8,odin_nam_cliff_r
 0x13c502c71b,odin_quake_settings
 0x14fbf56b56,odin_screen_settings
 0x114809948f,odin_shake_normal
@@ -42400,6 +42406,15 @@
 0x1c5cac42d0,ramuh__damagelightning_loc_r
 0x145b0fbb88,ramuh_angle_settings
 0x1427ddf986,ramuh_aura_end_frame
+0x0f41680bc3,ramuh_danger_a0
+0x0f366f3b55,ramuh_danger_a1
+0x0f6a455800,ramuh_danger_b0
+0x0f735e6941,ramuh_danger_c0
+0x0f3c1fff86,ramuh_danger_d0
+0x0f2504cec7,ramuh_danger_e0
+0x0f5203fe51,ramuh_danger_e1
+0x0fcb0aafeb,ramuh_danger_e2
+0x0f0e299d04,ramuh_danger_f0
 0x1187c11952,ramuh_dyn_floor_c
 0x11177e04c3,ramuh_dyn_floor_l
 0x11ed7139a0,ramuh_dyn_floor_r
@@ -42408,6 +42423,7 @@
 0x14e93354df,ramuh_light_settings
 0x18114304aa,ramuh_loc_damage_shock_c
 0x1881fc193b,ramuh_loc_damage_shock_l
+0x187bf32458,ramuh_loc_damage_shock_r
 0x145caa349f,ramuh_model_settings
 0x14a8752efe,ramuh_quake_settings
 0x152bf80a48,ramuh_screen_settings
