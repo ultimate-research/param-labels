@@ -21516,6 +21516,7 @@
 0x138bcfd17b,float_floor_right_x
 0x1a1aae7b56,float_floor_stop_frame_max
 0x1a26a3440f,float_floor_stop_frame_min
+0x17b32b7546,float_floor_stop_ratios
 0x13399163cd,float_floor_upper_y
 0x0b118362f3,float_frame
 0x09bba3642d,float_off
@@ -23906,6 +23907,7 @@
 0x15efe938a5,guest_butterfly_pos_z
 0x16248903bc,guest_carmilla_effects
 0x114ec37b9b,guest_double_odds
+0x1907f3c0b5,guest_dracula_total_frame
 0x122b86ddbc,guest_effect_scale
 0x10795b3c88,guest_fire_pos_z
 0x15785d6467,guest_franken_effects
@@ -23915,6 +23917,14 @@
 0x127c24303b,guest_layout_table
 0x13b7ece565,guest_left_position
 0x1391ca5aa0,guest_location_list
+0x1cc69c613b,guest_lottery_ratio_carmilla
+0x1b73250b0e,guest_lottery_ratio_dracula
+0x1b4115ea58,guest_lottery_ratio_franken
+0x1721c1a6c1,guest_lottery_ratio_kid
+0x1a04261351,guest_lottery_ratio_medusa
+0x19cf592996,guest_lottery_ratio_mummy
+0x1a5f9565cf,guest_lottery_ratio_reaper
+0x1cd6b63a6e,guest_lottery_ratio_werewolf
 0x14381ce21f,guest_max_speed_rate
 0x14e15593c5,guest_medusa_effects
 0x13157c3e71,guest_mummy_effects
