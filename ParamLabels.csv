@@ -42270,6 +42270,7 @@
 0x0b40f5565f,rabbit_rule
 0x11107273e0,raccel_arm_attack
 0x0d78d03969,raccel_ashiba
+0x10a850663f,raccel_bear_down
 0x1195b11b6a,raccel_cannon_tgt
 0x118e499f84,raccel_enemy_drop
 0x11b83bc379,raccel_floor_move
@@ -44345,6 +44346,8 @@
 0x1460694cfc,rframe_rot_check_min
 0x11246a459a,rframe_rot_return
 0x0e6c7dac7b,rframe_rot_rot
+0x181e69c591,rframe_ryuhyo_appear_max
+0x182264fac8,rframe_ryuhyo_appear_min
 0x0cc28231f0,rframe_scene
 0x115e5bfd87,rframe_shiftlight
 0x151f9e160f,rframe_sling_fire_max
@@ -44362,6 +44365,10 @@
 0x0fb7f8da1a,rframe_term2_se
 0x1405149782,rframe_thunder_check
 0x14abebd5c6,rframe_thunder_first
+0x17ea88fddc,rframe_turara_bloom_max
+0x17d685c285,rframe_turara_bloom_min
+0x16c8524676,rframe_turara_grow_max
+0x16f45f792f,rframe_turara_grow_min
 0x1201ed990d,rframe_ufo_visible
 0x16588636ca,rframe_ufo_visible_1st
 0x1633f18090,rframe_updown_wait_max
@@ -47444,6 +47451,7 @@
 0x1561a4be80,rrate_prominence_twin
 0x0abf6911df,rrate_rain
 0x1824a5b7c4,rrate_random_battle_good
+0x11661670a8,rrate_ryuhyo_down
 0x0eba2d94b9,rrate_sameroot
 0x0bd80d4c4f,rrate_sling
 0x12ee301946,rrate_taxi_visible
@@ -47530,6 +47538,9 @@
 0x0f07cd4e8c,rspeed_leafdown
 0x0d3b455e1d,rspeed_leafup
 0x0c1d3240b8,rspeed_river
+0x0d53d1e84e,rspeed_ryuhyo
+0x12c4e5ab56,rspeed_ryuhyo_drop
+0x10879b772f,rspeed_ryuhyo_up
 0x1b67fe166f,rspeed_to_fall_barrel_shoot
 0x0ab6b37ad2,rspeed_ufo
 0x108d96c362,rspeed_wall_move
@@ -47707,6 +47718,7 @@
 0x0caa496f98,ry_apple_max
 0x0c964450c1,ry_apple_min
 0x0fb14c6ec1,ry_floor_random
+0x0ebbb6fa80,ry_ryuhyo_down
 0x139c59c778,ry_whispy_wind_down
 0x117f92da8d,ry_whispy_wind_up
 0x088471730b,rya_mk_3
