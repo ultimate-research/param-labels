@@ -7752,9 +7752,11 @@
 0x17e4c41c51,chandelier_attack_param
 0x179d0e9f00,chandelier_attack_shape
 0x1893262cdd,chandelier_attack_vector
+0x1cfd790cbf,chandelier_durability_factor
 0x1636906028,chandelier_entry_param
 0x15cb0cfa4e,chandelier_exit_param
 0x1a2e5f26d9,chandelier_free_fall_param
+0x18d1c454c7,chandelier_valid_setting
 0x0a3885baf6,chandelure
 0x05879f36a9,chang
 0x18d4caa4eb,change_autonomy_distance
@@ -8312,6 +8314,7 @@
 0x07b3987f64,chun_li
 0x0c95fdf4fd,chun_li_zero
 0x0b870f6383,chunky_kong
+0x1988fed21d,church_ceiling_visibility
 0x0a9b5d09a7,church_far
 0x1b79701ba1,church_floating_entry_frame
 0x18f6d7f198,church_floating_in_speed
@@ -33738,6 +33741,8 @@
 0x0cbc0e591b,loading_type
 0x05cce455f7,lobby
 0x1d23586fe8,lobby_chandelier_damage_param
+0x19da8d8bae,lobby_chandelier_position
+0x14c005df7b,lobby_low_visibility
 0x0c7be650fe,lobby_middle
 0x0ae40affe9,lobby_near
 0x0cf4f636ae,lobby_near02
@@ -35038,6 +35043,11 @@
 0x122c49d962,market_near_ground
 0x128eba1161,market_near_illumi
 0x14401e8122,market_near_illumi02
+0x17bc8aab67,market_shop_damage_left
+0x1824b385c9,market_shop_damage_right
+0x1d0f7c029d,market_shop_durability_factor
+0x168f17ec7b,market_shop_shape_left
+0x17308144c1,market_shop_shape_right
 0x0d8bf2ae4e,market_sunfog
 0x09e82730f4,marshadow
 0x104a92491c,marshadow_attack
