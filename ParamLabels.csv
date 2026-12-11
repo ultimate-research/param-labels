@@ -44356,6 +44356,12 @@
 0x0e6c7dac7b,rframe_rot_rot
 0x181e69c591,rframe_ryuhyo_appear_max
 0x182264fac8,rframe_ryuhyo_appear_min
+0x17620cf71d,rframe_safetyzone_close
+0x16186a9b6f,rframe_safetyzone_hide
+0x161883d3e0,rframe_safetyzone_open
+0x168efd8945,rframe_safetyzone_show
+0x1ed557b32a,rframe_safetyzone_shutterclose
+0x1dfe9bdf9e,rframe_safetyzone_shutteropen
 0x0cc28231f0,rframe_scene
 0x115e5bfd87,rframe_shiftlight
 0x151f9e160f,rframe_sling_fire_max
@@ -47722,6 +47728,7 @@
 0x0fca341f96,rx_herohero_tgt
 0x0e2dc636e8,rx_jack_offset
 0x12c5f54fe1,rx_jyama_movex_min
+0x14212d3310,rx_prominence_random
 0x027509c013,ry
 0x0caa496f98,ry_apple_max
 0x0c964450c1,ry_apple_min
