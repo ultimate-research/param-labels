@@ -9125,6 +9125,10 @@
 0x082ca8e58e,colorf_r
 0x0fd5ecb896,coloring_models
 0x0a49b2eca1,colorparts
+0x136c3c5eb2,colosseum_clif_left
+0x14d2da1567,colosseum_clif_right
+0x1092ed1806,colosseum_wait_d
+0x10f85d38f4,colosseum_wait_u
 0x063995e396,colrr0
 0x064e92d300,colrr1
 0x06d79b82ba,colrr2
@@ -32507,6 +32511,7 @@
 0x12d1ddd244,ladder_speed_d_max
 0x128c5d6c76,ladder_speed_u_max
 0x0eaac877aa,ladder_stick_y
+0x0ec906f578,ladder_ud_edge
 0x13f7a91236,ladder_unit_ratio_y
 0x0c4a48bd71,ladder_width
 0x0aae81bdb9,ladderdown
@@ -44137,6 +44142,8 @@
 0x08ea4d7fb5,rfloorwv
 0x05adfba23d,rfoot
 0x1121af1773,rfoot_capsule_col
+0x15d6d5df37,rforce_chainfloor_max
+0x15ead8e06e,rforce_chainfloor_min
 0x0872669ecc,rforearm
 0x0b8ba48e73,rforearmsub
 0x17a7d1c4b8,rframe_aground_stay_max
@@ -44215,6 +44222,8 @@
 0x10756776a2,rframe_car_start
 0x0fb68a9761,rframe_car_wait
 0x12c2035d45,rframe_car_warning
+0x1ad6ae8ab1,rframe_chainfloor_wait_max
+0x1aeaa3b5e8,rframe_chainfloor_wait_min
 0x14ef960ad9,rframe_chappy_eating
 0x1d82eaff22,rframe_chappy_openmouth_check
 0x1b6e20b15f,rframe_chappy_openmouth_max
@@ -44253,6 +44262,7 @@
 0x15c486e189,rframe_fish_check_min
 0x1518211a25,rframe_fish_disappear
 0x131907229d,rframe_fish_hitstop
+0x15086cafad,rframe_floor_prebuild
 0x149eca4650,rframe_floor_rebuild
 0x171c484951,rframe_flower_disappear
 0x1336a90a81,rframe_front_fadein
@@ -44270,6 +44280,9 @@
 0x156288f929,rframe_hanenbou_3next
 0x1499669ea7,rframe_hanenbou_next
 0x161d37828a,rframe_hanenbou_rhythm
+0x193e91db17,rframe_helpfloor_show_max
+0x19029ce44e,rframe_helpfloor_show_min
+0x1517212232,rframe_helpfloor_wait
 0x1c378c20ad,rframe_herohero_color_change
 0x13c421544b,rframe_herohero_tgt
 0x1899b49c8e,rframe_jack_interval_max
@@ -44313,6 +44326,8 @@
 0x18f352396b,rframe_lost_wait_max_1st
 0x146af41c55,rframe_lost_wait_min
 0x18f0a1d924,rframe_lost_wait_min_1st
+0x14b07dfc83,rframe_nasu_show_max
+0x148c70c3da,rframe_nasu_show_min
 0x103bda1a60,rframe_nasu_wait
 0x149de23461,rframe_perio_visible
 0x1886f773e2,rframe_perio_visible_1st
@@ -47374,6 +47389,7 @@
 0x12f3f416ed,rrate_car_hitspeed
 0x11796a43d4,rrate_car_hitspin
 0x11e6cfec31,rrate_car_reverse
+0x177be37424,rrate_chainfloor_string
 0x16b6081273,rrate_chappy_openmouth
 0x10111d8a7e,rrate_dokan_kame
 0x1033869596,rrate_dokan_kani
@@ -47401,11 +47417,13 @@
 0x0cdd2bdaeb,rrate_ground
 0x10c2caf189,rrate_growpellet
 0x15bed19686,rrate_hanenbou_rhythm
+0x150ff1e9ce,rrate_helpfloor_right
 0x11188cd1a7,rrate_jack_appear
 0x110893aca1,rrate_jyama_movex
 0x117f949c37,rrate_jyama_movey
 0x11612bcccc,rrate_kong_appear
 0x13e99d7f9a,rrate_landingoniyon
+0x0f483bb30d,rrate_nasu_show
 0x117178c3fb,rrate_oniyon_blue
 0x1061783acc,rrate_oniyon_red
 0x1901e48ee9,rrate_oniyon_selectbefore
@@ -47502,6 +47520,7 @@
 0x149908f40e,rspeed_fish_2nd_half
 0x11726d10fa,rspeed_floor_move
 0x0fae258ee2,rspeed_hanenbou
+0x1002ef1395,rspeed_helpfloor
 0x0c48b5b547,rspeed_jyama
 0x12829a0865,rspeed_jyama_chase
 0x187bd1a323,rspeed_jyama_ladder_down
@@ -75579,9 +75598,15 @@
 0x05d14414cc,totem
 0x0410cca4f1,toto
 0x0548ad909f,totop
+0x1fbac09ea7,totukotu_base_attack_collisions
 0x1ed30dc44a,totukotu_camera_range_offset_x
 0x1f2a418150,totukotu_camera_target_offset_x
 0x1f5d46b1c6,totukotu_camera_target_offset_y
+0x227d666ec2,totukotu_joint_attack_collisions_1
+0x22e46f3f78,totukotu_joint_attack_collisions_2
+0x2293680fee,totukotu_joint_attack_collisions_3
+0x220d0c9a4d,totukotu_joint_attack_collisions_4
+0x227a0baadb,totukotu_joint_attack_collisions_5
 0x11011015fb,totukotu_offset_y
 0x0644fa9b87,tougue
 0x185d7e0589,tournament_auto_interval
