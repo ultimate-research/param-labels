@@ -2800,6 +2800,7 @@
 0x144b75deff,audience_cheer_score
 0x0e091b5afa,audio_track_no
 0x1171879797,audio_track_no_us
+0x14d2d69e27,aura_attack_position
 0x17300f776e,aura_effect_erase_frame
 0x0c3630be97,aura_hit_dmg
 0x0a7c912b43,aura_hit_f
