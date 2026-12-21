@@ -8973,6 +8973,7 @@
 0x1c655b0ae7,collision_attr_head_mushroom
 0x12c7990841,collision_attr_ice
 0x169c2f9aa4,collision_attr_ink_hit
+0x160e15febd,collision_attr_invalid
 0x1ae690bd0d,collision_attr_item_hammer
 0x1a6f665bee,collision_attr_jack_bullet
 0x19f9ff23e4,collision_attr_jack_final
