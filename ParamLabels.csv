@@ -2885,6 +2885,7 @@
 0x093143ddc5,attackt12
 0x0649642fd1,attk11
 0x04047e2314,attr
+0x05330809b6,attr_
 0x0e9cac4721,attr_attack_up
 0x18bde21b22,attr_based_powerup_param
 0x0f62844db0,attr_defense_up
@@ -8309,6 +8310,7 @@
 0x10e58ee60a,check_point_size
 0x1368444701,check_risk_interval
 0x0cc3efe8c6,check_second
+0x0b08a45632,check_side_
 0x15a68a0e22,check_turn_dash_frame
 0x0a695e23a8,check_type
 0x179cf97ffa,check_wall_jump_air_per
@@ -11103,6 +11105,7 @@
 0x0759ad9f33,damage6
 0x072eaaafa5,damage7
 0x07be15b234,damage8
+0x076dc346cf,damage_
 0x096b9b5647,damage_00
 0x091c9c66d1,damage_01
 0x098595376b,damage_02
@@ -12106,7 +12109,9 @@
 0x0abbc7a826,damage_999
 0x1590004167,damage_accel_mul_rate
 0x0ac3a7d97e,damage_add
+0x0b9ea8580a,damage_add_
 0x0fbf11fc14,damage_add_2nd_
+0x144a6e9b87,damage_add_reaction_
 0x0a82dd1262,damage_air
 0x0c8956a9ee,damage_air_1
 0x0c105ff854,damage_air_2
@@ -24382,6 +24387,7 @@
 0x0ad0834857,groundroot
 0x0f919a94bc,groundroot_left
 0x056dc044c5,group
+0x06c2b55593,group_
 0x0a6d92a368,group_list
 0x0c6de1149e,group_main_0
 0x0c1ae62408,group_main_1
@@ -24398,6 +24404,7 @@
 0x0fe69f6e64,group_main_leaf
 0x11d78c9960,group_main_no_ink
 0x0a56ca5bbf,group_none
+0x0bad3af354,group_self_
 0x0b490c2e4d,group_stone
 0x0f11ba7e93,group_table_agl
 0x0f200fa5bb,group_table_cau
@@ -27387,6 +27394,7 @@
 0x0ba67555ce,icon_size_4
 0x0e4f9d3f3e,icon_win_param
 0x02bf396750,id
+0x034202cb7b,id_
 0x14b1649f2a,id_clear_getter_0000
 0x14c663afbc,id_clear_getter_0001
 0x145f6afe06,id_clear_getter_0002
@@ -39024,6 +39032,7 @@
 0x06743c22de,no8m_f
 0x0484b1436e,no9m
 0x06cc8045bb,no9m_f
+0x03a4b90435,no_
 0x04d5cb9290,no_1
 0x044cc2c32a,no_2
 0x043bc5f3bc,no_3
@@ -39256,6 +39265,7 @@
 0x18026eb771,obj_motion_resource_name
 0x1ed56d43a4,obj_motion_resource_name_clear
 0x1e60410def,obj_motion_resource_name_reset
+0x10860c2250,object_category_
 0x0f89c64879,object_dist_max
 0x09232d562b,object_id
 0x0a854977fe,object_id_
@@ -39737,6 +39747,7 @@
 0x0a2d2193fb,over_frame
 0x139e41a60b,over_turn_ope_frame
 0x0ef9f058ed,overlap_effect
+0x0ccce8f16b,overlap_hit_
 0x0f134879bb,overlap_limit_y
 0x0c3b53ce9a,overlap_rate
 0x0a4d520526,overlap_se
@@ -44444,6 +44455,8 @@
 0x13d1bdf5ba,ref_flipped_ik_name
 0x0d590b3f87,ref_frame_mul
 0x0be0418301,ref_ik_name
+0x08d524eb38,ref_log_
+0x076046c0ab,ref_no_
 0x078e84ce49,reflect
 0x178f98688d,reflect_add_speed_x_mul
 0x17b2f8413d,reflect_add_speed_y_mul
@@ -71681,6 +71694,7 @@
 0x067b00651c,status
 0x0797a6b39d,status1
 0x070eafe227,status2
+0x073dacffc2,status_
 0x17a2eae8f6,status_start_turn_frame
 0x19f79d657d,status_start_turn_stick_x
 0x1dc66594ae,status_when_reflect_count_max
@@ -75809,6 +75823,7 @@
 0x0240550b4c,td
 0x0237523bda,te
 0x04c4e0a61f,team
+0x05a41a4ebb,team_
 0x06dfcb9ffd,team_1
 0x0646c2ce47,team_2
 0x0631c5fed1,team_3
@@ -76261,6 +76276,7 @@
 0x10c5f97066,third_degree_max
 0x10f9f44f3f,third_degree_min
 0x1187a1719e,third_start_delay
+0x058c22f801,this_
 0x0616a3cf80,thorn1
 0x068faa9e3a,thorn2
 0x0c683c0f15,thorn_size_x
@@ -76604,6 +76620,7 @@
 0x06d7a217a1,tingle
 0x094e014081,tiny_kong
 0x034883b84c,tip
+0x0456f42deb,tip_
 0x0e25fb8da8,tip_angle_hang
 0x10d7f346ed,tip_angle_hang_x
 0x10a0f4767b,tip_angle_hang_y
