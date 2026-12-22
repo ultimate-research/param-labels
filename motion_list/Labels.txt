@@ -6203,6 +6203,7 @@ effect_hitground
 effect_hitos
 effect_hitreel
 effect_hitstick
+effect_hitstopbeforeborn
 effect_hoist
 effect_hokahokalv1
 effect_hokahokalv2
@@ -6252,6 +6253,8 @@ effect_icebrastend
 effect_icebraststart
 effect_ignite
 effect_ignite_c2
+effect_ignite_c3
+effect_ignite_c4
 effect_ijike
 effect_ikespecialairnend
 effect_ikespecialairnendmax
@@ -7075,6 +7078,9 @@ effect_princeappeal
 effect_princechange
 effect_ptnanm
 effect_pullwire
+effect_pullwire_c2
+effect_pullwire_c3
+effect_pullwire_c4
 effect_punchcombo
 effect_punchcombo2
 effect_purge
@@ -7400,6 +7406,7 @@ effect_searchbomb
 effect_set
 effect_setair
 effect_setbomb
+effect_setbombmatanim
 effect_setground
 effect_shadowraycharge
 effect_shadowrayend
@@ -7516,6 +7523,9 @@ effect_shovellowerstabstart
 effect_shovelreflectair
 effect_shovelreflectground
 effect_shrink
+effect_shrinkvariationbig
+effect_shrinkvariationmid
+effect_shrinkvariationsml
 effect_shulkspecialairnbuster
 effect_shulkspecialairnend
 effect_shulkspecialairnjump
@@ -8997,6 +9007,9 @@ effect_throwspecial
 effect_throwup
 effect_throwupair
 effect_throwwire
+effect_throwwire_c2
+effect_throwwire_c3
+effect_throwwire_c4
 effect_thunderbolt
 effect_thundershot
 effect_thunderslash
@@ -20736,6 +20749,7 @@ game_hitground
 game_hitos
 game_hitreel
 game_hitstick
+game_hitstopbeforeborn
 game_hoist
 game_hokahokalv1
 game_hokahokalv2
@@ -20785,6 +20799,8 @@ game_icebrastend
 game_icebraststart
 game_ignite
 game_ignite_c2
+game_ignite_c3
+game_ignite_c4
 game_ijike
 game_ikespecialairnend
 game_ikespecialairnendmax
@@ -21610,6 +21626,9 @@ game_princeappeal
 game_princechange
 game_ptnanm
 game_pullwire
+game_pullwire_c2
+game_pullwire_c3
+game_pullwire_c4
 game_punchcombo
 game_punchcombo2
 game_purge
@@ -21926,6 +21945,7 @@ game_searchbomb
 game_set
 game_setair
 game_setbomb
+game_setbombmatanim
 game_setground
 game_shadowraycharge
 game_shadowrayend
@@ -22043,6 +22063,9 @@ game_shovellowerstabstart
 game_shovelreflectair
 game_shovelreflectground
 game_shrink
+game_shrinkvariationbig
+game_shrinkvariationmid
+game_shrinkvariationsml
 game_shulkspecialairnbuster
 game_shulkspecialairnend
 game_shulkspecialairnjump
@@ -23523,6 +23546,9 @@ game_throwspecial
 game_throwup
 game_throwupair
 game_throwwire
+game_throwwire_c2
+game_throwwire_c3
+game_throwwire_c4
 game_thunderbolt
 game_thundershot
 game_thunderslash
@@ -24184,6 +24210,7 @@ hit_ground
 hit_lb
 hit_reel
 hit_stick
+hitstop_before_born
 hoist
 hoist.nuanmb
 hoist2.nuanmb
@@ -26597,6 +26624,9 @@ ptn.nuanmb
 ptnanm
 pull.nuanmb
 pull_wire
+pull_wire_c2
+pull_wire_c3
+pull_wire_c4
 punch1r_end.nuanmb
 punch1r_endair.nuanmb
 punch1r_loop.nuanmb
@@ -27026,6 +27056,7 @@ search_bomb
 set
 set_air
 set_bomb
+set_bomb_mat_anim
 set_ground
 shadow_ray_charge
 shadow_ray_end
@@ -27195,6 +27226,9 @@ shovel_lower_stab_start
 shovel_reflect_air
 shovel_reflect_ground
 shrink
+shrink_variation_big
+shrink_variation_mid
+shrink_variation_sml
 shulk_special_air_n_buster
 shulk_special_air_n_end
 shulk_special_air_n_jump
@@ -29236,6 +29270,7 @@ sound_hitground
 sound_hitos
 sound_hitreel
 sound_hitstick
+sound_hitstopbeforeborn
 sound_hoist
 sound_hokahokalv1
 sound_hokahokalv2
@@ -29285,6 +29320,8 @@ sound_icebrastend
 sound_icebraststart
 sound_ignite
 sound_ignite_c2
+sound_ignite_c3
+sound_ignite_c4
 sound_ijike
 sound_ikespecialairnend
 sound_ikespecialairnendmax
@@ -30115,6 +30152,9 @@ sound_princeappeal
 sound_princechange
 sound_ptnanm
 sound_pullwire
+sound_pullwire_c2
+sound_pullwire_c3
+sound_pullwire_c4
 sound_punchcombo
 sound_punchcombo2
 sound_purge
@@ -30432,6 +30472,7 @@ sound_searchbomb
 sound_set
 sound_setair
 sound_setbomb
+sound_setbombmatanim
 sound_setground
 sound_shadowraycharge
 sound_shadowrayend
@@ -30549,6 +30590,9 @@ sound_shovellowerstabstart
 sound_shovelreflectair
 sound_shovelreflectground
 sound_shrink
+sound_shrinkvariationbig
+sound_shrinkvariationmid
+sound_shrinkvariationsml
 sound_shulkspecialairnbuster
 sound_shulkspecialairnend
 sound_shulkspecialairnjump
@@ -32026,6 +32070,9 @@ sound_throwspecial
 sound_throwup
 sound_throwupair
 sound_throwwire
+sound_throwwire_c2
+sound_throwwire_c3
+sound_throwwire_c4
 sound_thunderbolt
 sound_thundershot
 sound_thunderslash
@@ -34008,6 +34055,9 @@ throw_special
 throw_up
 throw_up_air
 throw_wire
+throw_wire_c2
+throw_wire_c3
+throw_wire_c4
 throwair.nuanmb
 throwed
 throwl.nuanmb
