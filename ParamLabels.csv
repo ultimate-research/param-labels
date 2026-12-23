@@ -48828,6 +48828,9 @@
 0x1c0f718c1b,s18_pc_007_spike_appear_rate
 0x17f3c117af,s18_pc_007_spike_damage
 0x1a70d3f6a1,s18_pc_008_fall_wait_frame
+0x1880339f33,s18_pc_009_clouda_speed_
+0x180ebc98d0,s18_pc_009_cloudb_speed_
+0x18c216984e,s18_pc_009_cloudc_speed_
 0x20fd25739e,s18_pc_011_attack_hit_stop_frame
 0x1932220090,s18_pc_011_hit_wait_frame
 0x16bbafd46d,s18_pc_011_lower_speed
@@ -48836,6 +48839,7 @@
 0x1728a29a90,s18_pc_011_speedup_rate
 0x15b3f369fc,s18_pc_011_stop_frame
 0x16dcd0998f,s18_pc_011_upper_speed
+0x172b200e02,s18_pc_011_use_hit_wait
 0x1bb0e0695e,s18_pc_013_blown_left_angle
 0x1c686f5eec,s18_pc_013_blown_right_angle
 0x1c12bcc853,s18_pc_013_passing_frame_max
