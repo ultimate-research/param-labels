@@ -24026,6 +24026,8 @@
 0x131e29b20b,giratina_shot_speed
 0x0c9ff9da3b,giratinashot
 0x0499bed60e,girl
+0x1092966ae2,glad1_wait_frame
+0x10e508b812,glad2_wait_frame
 0x10df77f35e,glare_blur_power
 0x11359869f1,glare_blur_switch
 0x0f2defa5f1,glare_fog_param
@@ -24494,6 +24496,7 @@
 0x12794762cc,guest_acceleration
 0x18e39e2bad,guest_appear_probability
 0x1d63c6c8ea,guest_appear_probability_step
+0x162c079b0e,guest_appearance_ratio
 0x15efe938a5,guest_butterfly_pos_z
 0x16248903bc,guest_carmilla_effects
 0x114ec37b9b,guest_double_odds
@@ -24531,6 +24534,7 @@
 0x16eedc59f5,guest_run_interval_max
 0x16d2d166ac,guest_run_interval_min
 0x0bf9b8b290,guest_scale
+0x1300f74696,guest_se_wait_frame
 0x11a265085c,guest_single_odds
 0x11460f323b,guest_triple_odds
 0x10e89e04a6,guest_view_point
@@ -30042,6 +30046,8 @@
 0x0fafae55f1,is_stage_battle
 0x0c05f46c62,is_stage_end
 0x106c6c1ec3,is_stage_gimmick
+0x12cc1d95a3,is_start_at_camera
+0x119ba23810,is_start_at_sound
 0x0c6337c717,is_sub_chara
 0x10d44b224b,is_switch_camera
 0x1584ed8597,is_switch_immediately
@@ -38060,6 +38066,10 @@
 0x18f23b5d35,moon_target_pos_offset_z
 0x05c035ecf6,moosh
 0x0ba0309ddc,more_than_0
+0x1e6ec1990c,morganacar_drop_wait_frame_max
+0x1e52cca655,morganacar_drop_wait_frame_min
+0x1e6e7bfde0,morganacar_pick_wait_frame_max
+0x1e5276c2b9,morganacar_pick_wait_frame_min
 0x10fcdb09f1,morganacar_sound
 0x0fdacb137e,morton_koopa_jr
 0x1398bbc369,morton_koopa_jr_ssb
@@ -77216,7 +77226,9 @@
 0x10d13a013b,train_quake_rate
 0x0bbc296f3e,train_speed
 0x16258ac2a3,train_start_wait_frame
+0x19d6cfe21e,train_warpin_enter_offset
 0x199976469b,train_warpin_finish_frame
+0x196e508607,train_warpout_exit_offset
 0x1abadbb188,train_warpout_finish_frame
 0x0c3eb90437,trainer_info
 0x103db49ce5,trainer_offset_z
