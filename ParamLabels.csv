@@ -71335,6 +71335,13 @@
 0x12395bd709,stage_param_normal
 0x0e05416674,stage_place_id
 0x0e6a41184a,stage_priority
+0x18d7244fae,stage_rate_bubbly_clouds
+0x18025a1962,stage_rate_castle_lololo
+0x18b64726b8,stage_rate_float_islands
+0x17104990bf,stage_rate_green_greens
+0x16b9f19d75,stage_rate_mt_dedede_1
+0x1620f8cccf,stage_rate_mt_dedede_2
+0x1657fffc59,stage_rate_mt_dedede_3
 0x0deb9621b2,stage_sh_name
 0x11320c0d7b,stage_sh_settings
 0x0d4b952177,stage_sub_001
