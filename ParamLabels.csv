@@ -2073,6 +2073,7 @@
 0x0dc72fc38c,attack_dash_l
 0x0d3d20feef,attack_dash_r
 0x0b5ae8328e,attack_data
+0x16a6f794f8,attack_data_number_tbl
 0x11a379ccea,attack_data_param
 0x17a339ec86,attack_data_valid_frame
 0x15ec0d15a1,attack_dead_speed_mul
@@ -3044,6 +3045,7 @@
 0x08c21ff3f8,b_line_b
 0x08b2750777,b_line_g
 0x08dfa8e39c,b_line_r
+0x165bc2e0fa,b_mother_attack_shield
 0x0bfe66a02f,b_path_name
 0x0c1d833bd7,b_to_c_minus
 0x0f3f6fd578,b_to_c_route_09
